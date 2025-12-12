@@ -1,0 +1,347 @@
+*
+{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+*::selection
+{
+    color:white;
+    background-color:black;
+}
+html,body
+{
+    width:100%;  
+    height:100%;
+}
+body{
+    background-color:rgb(250, 251, 252);
+}
+#nav
+{
+    height:120px;
+    width:100%;
+   
+    position:fixed;
+    padding:20px;
+    z-index:90;
+ display:flex;
+ justify-content:space-between;
+    align-items:center;
+}
+#nav #nav1
+{
+   
+    height:80px;
+    overflow:hidden;
+}
+#nav #nav1 svg
+{
+    display:block;
+}
+#nav #nav2
+{
+    display:flex;
+    justify-content:flex-start ;
+    align-items:center;
+   gap:30px;
+}
+
+#links {
+    padding: 30px;
+}
+ #nav2 #links a
+{
+    text-transform:uppercase;
+    text-decoration: none;
+    color:black;
+    font-weight: 500;
+    font-size: 14px;
+    margin: 0 20px;
+}
+#icons {
+    padding: 10px;
+    border-radius: 30px;
+    background-color: #F7F7F7;
+}
+
+#nav-part2 #icons i {
+    font-size: 18px;
+    margin: 0 20px;
+    font-weight: 100;
+}
+#cursor {
+    height: 130px;
+    width: 130px;
+    background-color: rgba(224, 139, 189, 0.814);
+    border-radius: 50%;
+    position: fixed;
+    transform: translate(-50%, -50%) scale(0);
+}
+#page1
+{
+width:100%;
+min-height:200vh;
+padding-top:60px;
+position:relative;
+
+}
+
+#page1 h1
+{
+margin:30px;
+font-size:10vw;
+text-transform:uppercase;
+font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+line-height:10vw;
+letter-spacing:-2px;
+}
+#video-container {
+    background-color: grey;
+    width: 100%;              /* full width of parent */
+    max-width: 1200px;        /* optional: limit max width */
+    aspect-ratio: 16 / 9;     /* keeps video proportional */
+    position: relative;
+    margin-bottom: 8px;       /* more breathing room */
+    overflow: hidden;         /* ensures video doesn’t spill out */
+    border-radius: 6px;       /* optional: rounded corners */
+}
+
+#video-container video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;        /* fills container nicely */
+    display: block;           /* removes inline spacing issues */
+}
+
+#play
+{
+background-color:black;
+color:white;
+font-size:1.3vw;
+/* font-weight:1px; */
+font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+border-radius: 50%;
+text-align:center;
+padding:3vw 2.2vw;
+position:fixed;
+opacity:0;
+scale:0;
+}
+#page2
+{
+    min-height:150vh;
+    width:100%;
+    position:relative;
+    display:flex;
+    align-items:center;
+    padding:1vw 1vw;
+    justify-content:space-between;
+    /* background-color:pink; */
+}
+#page2 .elem
+{
+    height:100%;
+    width:33%;
+   background-color:rgb(26, 24, 24);
+   overflow: hidden;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content:center;;
+}
+#page2 .elem img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    scale: 1.1;
+}
+.elem .dets
+{
+    height:30px;
+    width:70%;
+    border-radius:30px;
+    background-color:rgb(186, 89, 113);
+    /* top:50px;
+    left:50px;
+    transform:translate(50%,50%); */
+    position:absolute;
+    z-index: 9;
+}
+.elem .dets:hover
+{
+height:100px;
+}
+#page3
+{
+  min-height:120vh;
+  width: 100%;
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:space-evenly;
+  flex-wrap:wrap;
+  
+}
+/* #cursor
+{
+    height:100px;
+    width:100px;
+    border-radius:50px;
+    background-color:pink;
+    position: fixed;
+  translate:transform(-50%,-50%) ;
+  translate:scale(0);
+} */
+.child
+{
+    height:60vh;
+    width:40vw;
+    /* background-color: aqua; */
+    position: relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.child img
+{
+    height:100%;
+
+}
+@media (max-width:600px)
+{   
+    #nav {
+        /* height: 100px; */
+        width: 100%;
+        /* background-color: burlywood; */
+        position: fixed;
+        z-index: 99;
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        padding: 15px;
+    }
+
+    #nav #nav-part2 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 40px;
+    }
+
+    #links {
+        padding: 10px;
+        display: none;
+    }
+
+    #nav-part1 {
+        /* background-color: RED; */
+        height: 67px;
+        overflow: hidden;
+    }
+
+    #nav-part1 svg {
+        display: block;
+        height: 67px;
+        width: 80px;
+    }
+    #nav #twogoodlogo{
+        height: 40px;
+        margin-left: -20px;
+    }
+
+    #icons {
+        padding: 7px;
+        border-radius: 50px;
+        background-color: #F7F7F7;
+    }
+
+    #nav-part2 #icons i {
+        font-size: 15px;
+        margin: 0 20px;
+        font-weight: 100;
+    }
+    #page1
+    {
+     min-height:50vh;
+
+    }
+    #page1 h1
+    {
+    margin:30px;
+    font-size:15vw;
+    letter-spacing:-2px;
+    }
+    #video-cont
+{
+    width:100%;
+    height:25vh;
+    margin-top:4vw;
+}
+#video-cont video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#video-cont #play {
+    padding: 9.5vw 7.2vw;
+    font-size: 4.5vw;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    opacity: 1;
+    scale: 1;
+    transform: translate(-50%, -50%);
+}
+#page2 {
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 5vw 3vw;
+    flex-direction: column;
+    justify-content: space-between;
+    /* background-color: red; */
+}
+
+#page2 .elem {
+    height: 100vh;
+    width: 100%;
+    /* background-color: red; */
+    overflow: hidden;
+    margin-bottom: 3vw;
+}
+
+#page3 {
+    min-height: 120vh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.child {
+    height: 54vh;
+    width: 88vw;
+    /* background-color: red; */
+    /* border: 2px solid #000; */
+    position: relative;
+    padding: 15vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.child img {
+    height: 100%;
+}
+  /* #cursor {
+        height: 50px;
+        width: 50px;
+    } */
+
+}
